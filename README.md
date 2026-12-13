@@ -13,6 +13,7 @@ I put AI agents into production and keep them safe and measurable there. I've wo
 **Background**
 - Okta: identity presales for India and APAC, $500K+ ARR, Technical Excellence award.
 - Sanas: deployed real-time speech AI for enterprise contact centres.
-- PTC and TCS: product specialist; Java, Linux and Python automation.
+- PTC: product specialist.
+- TCS: Java, Linux and Python automation.
 
 [LinkedIn](https://www.linkedin.com/in/erroshanjha)
