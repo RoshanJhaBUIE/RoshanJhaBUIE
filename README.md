@@ -9,6 +9,7 @@ I put AI agents into production and keep them safe and measurable there. I've wo
 
 **Projects**
 - [`claude-guardrails-kit`](https://github.com/RoshanJhaBUIE/claude-guardrails-kit): PreToolUse guardrails for Claude Code. One dispatcher, a JSON policy, guards for secret files and destructive shell commands, a mission board and repo leases for parallel sessions. Python stdlib only, with tests.
+- [`hindi-voice-agent`](https://github.com/RoshanJhaBUIE/hindi-voice-agent): Hindi phone receptionist for small shops. Pipecat, Sarvam speech-to-text and text-to-speech, and an LLM with tools for catalogue search, visit booking and owner handoff. Each shop is a config folder. Offline tests included.
 
 **Background**
 - Okta: identity presales for India and APAC, $500K+ ARR, Technical Excellence award.
