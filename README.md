@@ -17,4 +17,4 @@ I put AI agents into production and keep them safe and measurable there. I've wo
 - PTC: product specialist.
 - TCS: Java, Linux and Python automation.
 
-[Website](https://roshanjhabuie.github.io/) · [LinkedIn](https://www.linkedin.com/in/erroshanjha)
+[Website](https://roshanjha.online/) · [LinkedIn](https://www.linkedin.com/in/erroshanjha)
